@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Facturas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<div class="container-form">
+    <h2>Generar Factura</h2>
+
+    <form id="formFactura">
+        <label>Cliente</label>
+        <select id="cliente" required></select>
+
+        <label>Vehículo</label>
+        <select id="vehiculo" required></select>
+
+        <label>Servicio</label>
+        <select id="servicio" required></select>
+
+        <button type="submit" class="btn-agregar">Generar Factura</button>
+        <button type="reset" class="btn-limpiar">Limpiar</button>
+        <a href="index.html" class="btn-volver">Volver</a>
+    </form>
+</div>
+
+<div class="container-table">
+    <h2>Listado de Facturas</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Vehículo</th>
+                <th>Servicio</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaFacturas"></tbody>
+    </table>
+    <h3 id="totalFactura" style="text-align:right; margin-right:20px;">Total: $0</h3>
+</div>
+
+<script src="js/facturas.js"></script>
+</body>
+</html>

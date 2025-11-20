@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehículos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+
+<div class="container-form">
+    <h2>Gestión de Vehículos</h2>
+
+    <form id="formVehiculo">
+        <input type="hidden" id="id">
+
+        <label>Marca</label>
+        <input type="text" id="marca" required>
+
+        <label>Modelo</label>
+        <input type="text" id="modelo" required>
+
+        <label>Placa</label>
+        <input type="text" id="placa" required>
+
+        <button type="submit" class="btn-agregar">Guardar</button>
+        <button type="reset" class="btn-limpiar">Limpiar</button>
+        <a href="index.html" class="btn-volver">Volver</a>
+    </form>
+</div>
+
+<div class="container-table">
+    <h2>Listado de Vehículos</h2>
+
+    <!-- 🔍 BUSCADOR -->
+    <input type="text" id="buscar" class="input-buscar" placeholder="Buscar vehículo...">
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Placa</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaVehiculos"></tbody>
+    </table>
+
+    <!-- 📌 PAGINACIÓN -->
+    <div class="paginacion">
+        <button id="btnAnterior" class="btn-pag">Anterior</button>
+        <span id="paginacion">Página 1</span>
+        <button id="btnSiguiente" class="btn-pag">Siguiente</button>
+    </div>
+</div>
+
+<script src="js/vehiculos.js"></script>
+</body>
+</html>
